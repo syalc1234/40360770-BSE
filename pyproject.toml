@@ -1,16 +1,27 @@
+[build-system]
+requires = ["hatchling >= 1.26"]
+build-backend = "hatchling.build"
+
 [project]
-name = "bse_40360770_syalc1234"
-version = "0.0.1"
-authors = [
-  { name="Sean Yalcin", email="syalcin01@qub.ac.uk" },
-]
-description = "Package for Pricing European Call, Put and Down & Out Options for final year project."
+name = "bse-40360770"
+version = "0.1.0"
+description = "Black-Scholes equation finite difference and analytical option pricing tools"
 readme = "README.md"
-requires-python = ">=3.9"
-classifiers = [
-    "Programming Language :: Python :: 3",
-    "Operating System :: OS Independent",
+requires-python = ">=3.10"
+dependencies = [
+    "numpy",
+    "scipy",
+    "numba",
 ]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[tool.setuptools.packages.find]
+include = ["bse_40360770*"]
+
 license = "MIT"
 license-files = ["LICEN[CS]E*"]
 
@@ -18,6 +29,4 @@ license-files = ["LICEN[CS]E*"]
 Homepage = "https://github.com/syalc1234/40360770-BSE"
 Issues = "https://github.com/syalc1234/40360770-BSE/issues"
 
-[build-system]
-requires = ["setuptools >= 77.0.3", "numba", "numpy", "scipy"]
-build-backend = "setuptools.build_meta"
+
