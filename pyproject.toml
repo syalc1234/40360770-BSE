@@ -1,0 +1,23 @@
+[project]
+name = "bse_40360770_syalc1234"
+version = "0.0.1"
+authors = [
+  { name="Sean Yalcin", email="syalcin01@qub.ac.uk" },
+]
+description = "Package for Pricing European Call, Put and Down & Out Options for final year project."
+readme = "README.md"
+requires-python = ">=3.9"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+]
+license = "MIT"
+license-files = ["LICEN[CS]E*"]
+
+[project.urls]
+Homepage = "https://github.com/syalc1234/40360770-BSE"
+Issues = "https://github.com/syalc1234/40360770-BSE/issues"
+
+[build-system]
+requires = ["setuptools >= 77.0.3", "numba", "numpy", "scipy"]
+build-backend = "setuptools.build_meta"
